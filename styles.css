@@ -1,0 +1,132 @@
+/* General Body Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Form & Success Card Styling */
+.form-container {
+    background-color: #ffffff;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    width: 350px;
+    text-align: center;
+}
+
+h2 {
+    color: #333;
+    margin-bottom: 1.5rem;
+}
+
+/* Specific styling for the login form title */
+#login-form h2 {
+    color: #4a4a4a; /* Dark blue/purple from image */
+}
+
+/* Specific styling for the success card */
+.success-card h2 {
+    color: #2dbf9e; /* Teal from image */
+}
+.success-card p {
+    color: #555;
+    font-size: 1rem;
+}
+
+
+/* Input Fields */
+.input-group {
+    margin-bottom: 1rem;
+    text-align: left;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: #555;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-sizing: border-box; /* Important for padding to work well */
+}
+
+/* Show Password Styling */
+.show-password-group {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    text-align: left;
+}
+
+.show-password-group input {
+    margin-right: 0.5rem;
+}
+
+.show-password-group label {
+    color: #555;
+    font-size: 0.9rem;
+}
+
+/* Login Button */
+button {
+    width: 100%;
+    padding: 0.75rem;
+    border: none;
+    border-radius: 5px;
+    background-color: #6a66e0; /* Blue/purple from image */
+    color: white;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #5551c9;
+}
+
+/* Disabled button state */
+button:disabled {
+    background-color: #aaa;
+    cursor: not-allowed;
+}
+
+/* --- Password Strength & Error Messages --- */
+
+/* Base style for the message p tag */
+#password-strength-msg {
+    font-size: 0.85rem;
+    margin-top: 5px;
+    text-align: left;
+    height: 1.2em; /* Reserve space to prevent layout shift */
+}
+
+/* Strength indicator colors */
+.strength-weak {
+    color: #e74c3c; /* Red */
+}
+
+.strength-medium {
+    color: #f39c12; /* Orange */
+}
+
+.strength-strong {
+    color: #2ecc71; /* Green */
+}
+
+/* General form error */
+#form-error-msg {
+    font-size: 0.9rem;
+    color: #e74c3c; /* Red */
+    margin-top: 1rem;
+    height: 1.2em;
+}

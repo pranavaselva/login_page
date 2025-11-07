@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="form-containers">
+        <form id="login-form">
+           <h2>Login Form</h2>
+
+           <div class="input-group">
+            <label for="username">Username</label>
+            <input type="text" id="username" name="username" required>
+           </div>
+
+           <div class="input-group">
+            <label for="password">Password</label>
+            <input type="password" name="password" id="password" required>
+            <p id="password-strength-msg"></p>
+           </div>
+
+           <div class="show-password-group">
+            <input type="checkbox" id="show-password">
+            <label for="show-password">Show Password</label>
+           </div>
+
+           <button type="submit" id="login-button">Login</button>
+
+           <p id="form-err-msg"></p>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
